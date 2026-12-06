@@ -1,0 +1,347 @@
+{
+  "hero": {
+    "alt": "Two people talking at the entrance of a West London-style commercial building",
+    "original": [
+      1672,
+      941
+    ],
+    "variants": [
+      {
+        "file": "hero-hd-560.webp",
+        "width": 560,
+        "height": 315
+      },
+      {
+        "file": "hero-hd-960.webp",
+        "width": 960,
+        "height": 540
+      },
+      {
+        "file": "hero-hd-1280.webp",
+        "width": 1280,
+        "height": 720
+      },
+      {
+        "file": "hero-hd-1600.webp",
+        "width": 1600,
+        "height": 900
+      }
+    ],
+    "mobile": [
+      {
+        "file": "hero-mobile-hd-520.webp",
+        "width": 520,
+        "height": 329
+      },
+      {
+        "file": "hero-mobile-hd-820.webp",
+        "width": 820,
+        "height": 519
+      },
+      {
+        "file": "hero-mobile-hd-1170.webp",
+        "width": 1170,
+        "height": 741
+      }
+    ]
+  },
+  "staffing": {
+    "alt": "Staffing coordinators discussing a shift brief at a distribution office",
+    "original": [
+      1536,
+      1024
+    ],
+    "variants": [
+      {
+        "file": "staffing-hd-440.webp",
+        "width": 440,
+        "height": 293
+      },
+      {
+        "file": "staffing-hd-800.webp",
+        "width": 800,
+        "height": 533
+      },
+      {
+        "file": "staffing-hd-1280.webp",
+        "width": 1280,
+        "height": 853
+      },
+      {
+        "file": "staffing-hd-1536.webp",
+        "width": 1536,
+        "height": 1024
+      }
+    ]
+  },
+  "security": {
+    "alt": "A security officer welcoming a visitor at a commercial reception",
+    "original": [
+      1536,
+      1024
+    ],
+    "variants": [
+      {
+        "file": "security-hd-440.webp",
+        "width": 440,
+        "height": 293
+      },
+      {
+        "file": "security-hd-800.webp",
+        "width": 800,
+        "height": 533
+      },
+      {
+        "file": "security-hd-1280.webp",
+        "width": 1280,
+        "height": 853
+      },
+      {
+        "file": "security-hd-1536.webp",
+        "width": 1536,
+        "height": 1024
+      }
+    ]
+  },
+  "facilities": {
+    "alt": "A facilities coordinator and building manager reviewing a tablet",
+    "original": [
+      1536,
+      1024
+    ],
+    "variants": [
+      {
+        "file": "facilities-hd-440.webp",
+        "width": 440,
+        "height": 293
+      },
+      {
+        "file": "facilities-hd-800.webp",
+        "width": 800,
+        "height": 533
+      },
+      {
+        "file": "facilities-hd-1280.webp",
+        "width": 1280,
+        "height": 853
+      },
+      {
+        "file": "facilities-hd-1536.webp",
+        "width": 1536,
+        "height": 1024
+      }
+    ]
+  },
+  "coverage": {
+    "alt": "Brick offices and industrial units beside a West London-style commercial street",
+    "original": [
+      1536,
+      1024
+    ],
+    "variants": [
+      {
+        "file": "coverage-hd-440.webp",
+        "width": 440,
+        "height": 293
+      },
+      {
+        "file": "coverage-hd-800.webp",
+        "width": 800,
+        "height": 533
+      },
+      {
+        "file": "coverage-hd-1280.webp",
+        "width": 1280,
+        "height": 853
+      },
+      {
+        "file": "coverage-hd-1536.webp",
+        "width": 1536,
+        "height": 1024
+      }
+    ]
+  },
+  "office": {
+    "alt": "Two workers crossing a light-filled commercial office lobby",
+    "original": [
+      1536,
+      1024
+    ],
+    "variants": [
+      {
+        "file": "office-hd-440.webp",
+        "width": 440,
+        "height": 293
+      },
+      {
+        "file": "office-hd-800.webp",
+        "width": 800,
+        "height": 533
+      }
+    ]
+  },
+  "logistics": {
+    "alt": "Warehouse workers discussing a morning brief beside a marked aisle",
+    "original": [
+      1536,
+      1024
+    ],
+    "variants": [
+      {
+        "file": "logistics-hd-440.webp",
+        "width": 440,
+        "height": 293
+      },
+      {
+        "file": "logistics-hd-800.webp",
+        "width": 800,
+        "height": 533
+      }
+    ]
+  },
+  "handover": {
+    "alt": "Two colleagues talking during a handover in a shared office",
+    "original": [
+      1536,
+      1024
+    ],
+    "variants": [
+      {
+        "file": "handover-hd-440.webp",
+        "width": 440,
+        "height": 293
+      },
+      {
+        "file": "handover-hd-800.webp",
+        "width": 800,
+        "height": 533
+      },
+      {
+        "file": "handover-hd-1280.webp",
+        "width": 1280,
+        "height": 853
+      },
+      {
+        "file": "handover-hd-1536.webp",
+        "width": 1536,
+        "height": 1024
+      }
+    ]
+  },
+  "hiring": {
+    "alt": "An employer and a recruitment colleague discussing a role at a table",
+    "original": [
+      1536,
+      1024
+    ],
+    "variants": [
+      {
+        "file": "hiring-hd-440.webp",
+        "width": 440,
+        "height": 293
+      },
+      {
+        "file": "hiring-hd-800.webp",
+        "width": 800,
+        "height": 533
+      },
+      {
+        "file": "hiring-hd-1280.webp",
+        "width": 1280,
+        "height": 853
+      },
+      {
+        "file": "hiring-hd-1536.webp",
+        "width": 1536,
+        "height": 1024
+      }
+    ]
+  },
+  "welcome": {
+    "alt": "A reception colleague welcoming a contractor at an office entrance",
+    "original": [
+      1536,
+      1024
+    ],
+    "variants": [
+      {
+        "file": "welcome-hd-440.webp",
+        "width": 440,
+        "height": 293
+      },
+      {
+        "file": "welcome-hd-800.webp",
+        "width": 800,
+        "height": 533
+      },
+      {
+        "file": "welcome-hd-1280.webp",
+        "width": 1280,
+        "height": 853
+      },
+      {
+        "file": "welcome-hd-1536.webp",
+        "width": 1536,
+        "height": 1024
+      }
+    ]
+  },
+  "workplace": {
+    "alt": "A coordinator taking notes while checking a shared workplace",
+    "original": [
+      1536,
+      1024
+    ],
+    "variants": [
+      {
+        "file": "workplace-hd-440.webp",
+        "width": 440,
+        "height": 293
+      },
+      {
+        "file": "workplace-hd-800.webp",
+        "width": 800,
+        "height": 533
+      },
+      {
+        "file": "workplace-hd-1280.webp",
+        "width": 1280,
+        "height": 853
+      },
+      {
+        "file": "workplace-hd-1536.webp",
+        "width": 1536,
+        "height": 1024
+      }
+    ]
+  },
+  "careers": {
+    "alt": "A candidate and recruiter talking during an interview",
+    "original": [
+      1536,
+      1024
+    ],
+    "variants": [
+      {
+        "file": "careers-hd-440.webp",
+        "width": 440,
+        "height": 293
+      },
+      {
+        "file": "careers-hd-800.webp",
+        "width": 800,
+        "height": 533
+      },
+      {
+        "file": "careers-hd-1280.webp",
+        "width": 1280,
+        "height": 853
+      },
+      {
+        "file": "careers-hd-1536.webp",
+        "width": 1536,
+        "height": 1024
+      }
+    ]
+  }
+}
