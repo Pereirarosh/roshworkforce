@@ -43,7 +43,7 @@ if (form) {
       'Name: ' + data.name, 'Reply email: ' + data.email, 'Service: ' + service,
       'Site postcode: ' + (data.postcode || 'Not supplied'), '', data.message
     ];
-    fallback.href = 'mailto:info@roshworkforceservices.co.uk?subject=' + subject + '&body=' + encodeURIComponent(lines.join('\r\n'));
+    fallback.href = 'mailto:info@roshworkforceservices.co.uk?cc=roshworkforceservices%40gmail.com&subject=' + subject + '&body=' + encodeURIComponent(lines.join('\r\n'));
     fallback.hidden = true;
     if (!online) {
       fallback.hidden = false;

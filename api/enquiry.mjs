@@ -62,6 +62,7 @@ export default {
         body: JSON.stringify({
           from: sender,
           to: [recipient],
+          cc: ['roshworkforceservices@gmail.com'],
           reply_to: email,
           subject: 'Website enquiry: ' + service,
           text: [
